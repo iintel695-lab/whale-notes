@@ -36,6 +36,7 @@
 - [AI 卡住的时候，不会自己喊停](https://www.douyin.com/video/7709869730483506482)
 - [为了让它看一眼文件在不在，我一个月花了一百多](https://www.douyin.com/video/7710609976158342441)
 - [26 个没退出的浏览器，把 swap 吃到 94%](https://www.douyin.com/video/7710981521292758312)
+- [300 条私信里，64 条是我写的](https://www.douyin.com/video/7711724136002850090)
 
 图文卡片和合成脚本在 `douyin/` 下，一篇一帖：
 
