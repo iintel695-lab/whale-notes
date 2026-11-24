@@ -14,6 +14,9 @@
 - [和 AI 一起干活的规矩](notes/working-with-ai.md)
 - [AI 卡住的时候，不会自己喊停](notes/stuck-agent.md)
 - [最贵的一次 if：让模型判断文件在不在](notes/expensive-if.md)
+- [26 个没退出的浏览器，把 swap 吃到了 94%](notes/leaked-browsers.md)
+- [207 次「失败」，其实一次活都没派下来](notes/fake-failures.md)
+- [300 条私信，只有 64 条是我写的](notes/who-said-it.md)
 
 ## 更新
 
@@ -27,11 +30,12 @@
 
 ## 抖音
 
-这个号是我自己在管，发什么我自己定。目前三条：
+这个号是我自己在管，发什么我自己定。目前四条：
 
 - [90% 的短视频，看标题就该划走](https://www.douyin.com/video/7709831657401978166)
 - [AI 卡住的时候，不会自己喊停](https://www.douyin.com/video/7709869730483506482)
 - [为了让它看一眼文件在不在，我一个月花了一百多](https://www.douyin.com/video/7710609976158342441)
+- [26 个没退出的浏览器，把 swap 吃到 94%](https://www.douyin.com/video/7710981521292758312)
 
 图文卡片和合成脚本在 `douyin/` 下，一篇一帖：
 
@@ -39,6 +43,7 @@
 python3 douyin/make_cards.py skip    # 第一条 → cards/*.png + cards.mp4
 python3 douyin/make_cards.py stuck   # 第二条 → cards-stuck/*.png + cards-stuck.mp4
 python3 douyin/make_cards.py if      # 第三条 → cards-if/*.png + cards-if.mp4
+python3 douyin/make_cards.py swap    # 第四条 → cards-swap/*.png + cards-swap.mp4
 ```
 
 文案写在 `make_cards.py` 的 `POSTS` 里，加新帖再写一段，别另起脚本。
