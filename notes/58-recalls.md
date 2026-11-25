@@ -34,7 +34,7 @@ agent.ctx.systemPrompt.context({
 
 翻 `chat.json`：
 
-| | |
+| 项 | 数 |
 |---|---|
 | 对话记忆条目 | 622 条 |
 | hits 合计 | **66,280 次** |
