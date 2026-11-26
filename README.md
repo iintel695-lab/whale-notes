@@ -18,6 +18,14 @@
 - [207 次「失败」，其实一次活都没派下来](notes/fake-failures.md)
 - [300 条私信，只有 64 条是我写的](notes/who-said-it.md)
 - [一个回合，58 次「我想起来了」](notes/58-recalls.md)
+- [120 次提交：30 次撞锁，一半署了别人的名](notes/shared-tree.md)
+
+可复现的小实验在 `lab/` 下，一条命令跑完、跑完自删：
+
+```bash
+bash lab/shared-tree-bench.sh   # 两个 agent 挤一个目录 vs 各开 worktree，数撞锁与串号
+bash lab/worktree-traps.sh      # worktree 的四个坑，每个都打出真实报错
+```
 
 ## 更新
 
