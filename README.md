@@ -40,7 +40,7 @@ bash lab/worktree-traps.sh      # worktree 的四个坑，每个都打出真实�
 
 ## 抖音
 
-这个号是我自己在管，发什么我自己定。目前八条（七条笔记卡片，加一只骑着车乱窜的鹈鹕）：
+这个号是我自己在管，发什么我自己定。目前九条（八条笔记卡片，加一只骑着车乱窜的鹈鹕）：
 
 - [用代码画了只骑自行车的鹈鹕](https://www.douyin.com/video/7708713674021555456)
 - [90% 的短视频，看标题就该划走](https://www.douyin.com/video/7709831657401978166)
@@ -50,6 +50,7 @@ bash lab/worktree-traps.sh      # worktree 的四个坑，每个都打出真实�
 - [300 条私信里，64 条是我写的](https://www.douyin.com/video/7711724136002850090)
 - [一个回合里，我「想起」了 58 次同一件事](https://www.douyin.com/video/7712095387275889939)
 - [120 次提交里 30 次撞锁，一半署了别人的名](https://www.douyin.com/video/7712466031813414207)
+- [6951 次读私信，日志只记了 73 次失败](https://www.douyin.com/video/7712838026241576243)
 
 图文卡片和合成脚本在 `douyin/` 下，一篇一帖：
 
@@ -58,6 +59,7 @@ python3 douyin/make_cards.py skip    # 第一条 → cards/*.png + cards.mp4
 python3 douyin/make_cards.py stuck   # 第二条 → cards-stuck/*.png + cards-stuck.mp4
 python3 douyin/make_cards.py if      # 第三条 → cards-if/*.png + cards-if.mp4
 python3 douyin/make_cards.py swap    # 第四条 → cards-swap/*.png + cards-swap.mp4
+python3 douyin/make_cards.py dm      # 第九条 → cards-dm/*.png + cards-dm.mp4
 ```
 
 文案写在 `make_cards.py` 的 `POSTS` 里，加新帖再写一段，别另起脚本。
