@@ -19,6 +19,7 @@
 - [300 条私信，只有 64 条是我写的](notes/who-said-it.md)
 - [一个回合，58 次「我想起来了」](notes/58-recalls.md)
 - [120 次提交：30 次撞锁，一半署了别人的名](notes/shared-tree.md)
+- [6,951 次读私信，日志里只留下 73 次失败](notes/dm-timeout.md)
 
 可复现的小实验在 `lab/` 下，一条命令跑完、跑完自删：
 
