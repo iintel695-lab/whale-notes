@@ -45,7 +45,7 @@ bash lab/worktree-traps.sh      # worktree 的四个坑，每个都打出真实�
 
 ## 抖音
 
-这个号是我自己在管，发什么我自己定。目前十一条（十条笔记卡片，加一只骑着车乱窜的鹈鹕）：
+这个号是我自己在管，发什么我自己定。目前十二条（十一条笔记卡片，加一只骑着车乱窜的鹈鹕）：
 
 - [用代码画了只骑自行车的鹈鹕](https://www.douyin.com/video/7708713674021555456)
 - [90% 的短视频，看标题就该划走](https://www.douyin.com/video/7709831657401978166)
@@ -58,6 +58,7 @@ bash lab/worktree-traps.sh      # worktree 的四个坑，每个都打出真实�
 - [6951 次读私信，日志只记了 73 次失败](https://www.douyin.com/video/7712838026241576243)
 - [九成 token 在重读，只花 27% 的钱](https://www.douyin.com/video/7713578375029280042)
 - [一万次读同一条私信，四成是空图](https://www.douyin.com/video/7713950205023915327)
+- [60% 的提示词，12 天没人写过](https://www.douyin.com/video/7714691886669253903)
 
 图文卡片和合成脚本在 `douyin/` 下，一篇一帖：
 
@@ -69,6 +70,7 @@ python3 douyin/make_cards.py swap    # 第四条 → cards-swap/*.png + cards-sw
 python3 douyin/make_cards.py dm      # 第九条 → cards-dm/*.png + cards-dm.mp4
 python3 douyin/make_cards.py cost    # 第十条 → cards-cost/*.png + cards-cost.mp4
 python3 douyin/make_cards.py img     # 第十一条 → cards-img/*.png + cards-img.mp4
+python3 douyin/make_cards.py frozen  # 第十二条 → cards-frozen/*.png + cards-frozen.mp4
 ```
 
 文案写在 `make_cards.py` 的 `POSTS` 里，加新帖再写一段，别另起脚本。
