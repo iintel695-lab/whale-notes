@@ -23,6 +23,7 @@
 - [120 次提交：30 次撞锁，一半署了别人的名](notes/shared-tree.md)
 - [6,951 次读私信，日志里只留下 73 次失败](notes/dm-timeout.md)
 - [「已清空，只算这一次」，这句话出现了 6 次](notes/stale-id.md)
+- [注释写着「由 soul.py 生成」，它其实从没被生成过](notes/frozen-block.md)
 - [一次卡顿，两条日志：452 行超时，其实是 320 次](notes/one-stall-two-lines.md)
 
 可复现的小实验在 `lab/` 下，一条命令跑完、跑完自删：
