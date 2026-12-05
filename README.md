@@ -26,6 +26,7 @@
 - [注释写着「由 soul.py 生成」，它其实从没被生成过](notes/frozen-block.md)
 - [一次卡顿，两条日志：452 行超时，其实是 320 次](notes/one-stall-two-lines.md)
 - [37,752 个 token 的提示词，每次新开会话都要重付最后 6,648 个](notes/cache-tail.md)
+- [同一屏写了 16,057 次，24MB 里只有 59 种版式](notes/same-screen.md)
 
 可复现的小实验在 `lab/` 下，一条命令跑完、跑完自删：
 
@@ -33,6 +34,7 @@
 bash lab/shared-tree-bench.sh   # 两个 agent 挤一个目录 vs 各开 worktree，数撞锁与串号
 bash lab/worktree-traps.sh      # worktree 的四个坑，每个都打出真实报错
 bash lab/cache-bill.sh          # 前缀缓存账单：全价 token 花在哪、每个会话第一句付多少
+bash lab/snapshot-entropy.sh    # 私信调试日志：24MB 里有多少字节是重复的
 ```
 
 ## 更新
