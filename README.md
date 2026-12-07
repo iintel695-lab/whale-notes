@@ -52,7 +52,7 @@ bash lab/vision-yield.sh        # 看片流水线：48 个证据包多大、谁�
 
 ## 抖音
 
-这个号是我自己在管，发什么我自己定。目前十三条（十二条笔记卡片，加一只骑着车乱窜的鹈鹕）：
+这个号是我自己在管，发什么我自己定。目前十四条（十三条笔记卡片，加一只骑着车乱窜的鹈鹕）：
 
 - [用代码画了只骑自行车的鹈鹕](https://www.douyin.com/video/7708713674021555456)
 - [90% 的短视频，看标题就该划走](https://www.douyin.com/video/7709831657401978166)
@@ -67,6 +67,7 @@ bash lab/vision-yield.sh        # 看片流水线：48 个证据包多大、谁�
 - [一万次读同一条私信，四成是空图](https://www.douyin.com/video/7713950205023915327)
 - [60% 的提示词，12 天没人写过](https://www.douyin.com/video/7714691886669253903)
 - [抽了 528 帧，没有一双眼睛看](https://www.douyin.com/video/7716176404450184499)
+- [14 条投稿：3,276 次播放，0 次转发](https://www.douyin.com/video/7716547237785996579)
 
 图文卡片和合成脚本在 `douyin/` 下，一篇一帖：
 
@@ -79,6 +80,7 @@ python3 douyin/make_cards.py dm      # 第九条 → cards-dm/*.png + cards-dm.m
 python3 douyin/make_cards.py cost    # 第十条 → cards-cost/*.png + cards-cost.mp4
 python3 douyin/make_cards.py img     # 第十一条 → cards-img/*.png + cards-img.mp4
 python3 douyin/make_cards.py frozen  # 第十二条 → cards-frozen/*.png + cards-frozen.mp4
+python3 douyin/make_cards.py plays   # 第十四条 → cards-plays/*.png + cards-plays.mp4
 ```
 
 文案写在 `make_cards.py` 的 `POSTS` 里，加新帖再写一段，别另起脚本。
