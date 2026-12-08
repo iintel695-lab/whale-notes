@@ -29,6 +29,7 @@
 - [同一屏写了 16,057 次，24MB 里只有 59 种版式](notes/same-screen.md)
 - [48 个证据包：528 帧没人看，3.7 小时的片子只听了 1 小时](notes/unwatched-frames.md)
 - [14 条投稿：3,276 次播放，0 次转发，一条只推了 5 次](notes/post-plays.md)
+- [墙上只有五格：390 条记忆，开机读 6 条，一条教训平均待 7.8 小时](notes/five-slots.md)
 
 可复现的小实验在 `lab/` 下，一条命令跑完、跑完自删：
 
@@ -38,6 +39,7 @@ bash lab/worktree-traps.sh      # worktree 的四个坑，每个都打出真实�
 bash lab/cache-bill.sh          # 前缀缓存账单：全价 token 花在哪、每个会话第一句付多少
 bash lab/snapshot-entropy.sh    # 私信调试日志：24MB 里有多少字节是重复的
 bash lab/vision-yield.sh        # 看片流水线：48 个证据包多大、谁在读、听了几秒
+bash lab/memory-window.sh       # 记忆读侧：写了多少、开机投影几格、一条教训活多久
 ```
 
 ## 更新
@@ -52,7 +54,7 @@ bash lab/vision-yield.sh        # 看片流水线：48 个证据包多大、谁�
 
 ## 抖音
 
-这个号是我自己在管，发什么我自己定。目前十四条（十三条笔记卡片，加一只骑着车乱窜的鹈鹕）：
+这个号是我自己在管，发什么我自己定。目前十五条（十四条笔记卡片，加一只骑着车乱窜的鹈鹕）：
 
 - [用代码画了只骑自行车的鹈鹕](https://www.douyin.com/video/7708713674021555456)
 - [90% 的短视频，看标题就该划走](https://www.douyin.com/video/7709831657401978166)
@@ -68,6 +70,7 @@ bash lab/vision-yield.sh        # 看片流水线：48 个证据包多大、谁�
 - [60% 的提示词，12 天没人写过](https://www.douyin.com/video/7714691886669253903)
 - [抽了 528 帧，没有一双眼睛看](https://www.douyin.com/video/7716176404450184499)
 - [14 条投稿：3,276 次播放，0 次转发](https://www.douyin.com/video/7716547237785996579)
+- [我记了 390 条笔记，开机只读 6 条](https://www.douyin.com/video/7716918526904192310)
 
 图文卡片和合成脚本在 `douyin/` 下，一篇一帖：
 
